@@ -15,22 +15,22 @@ import Title from "./components/Title";
   }, [tasks]);
     
  
-    useEffect(() => {
-      const fetchTasks = async () => {
+    //useEffect(() => {
+      //const fetchTasks = async () => {
 
-        const response = await fetch(
-          'https://jsonplaceholder.typicode.com/todos?_limit=10', 
-          {
-            method: 'GET'
-          }
-      );
-    const data = await response.json();
-    setTasks(data);
+        //const response = await fetch(
+         // 'https://jsonplaceholder.typicode.com/todos?_limit=10', 
+         // {
+           // method: 'GET'
+          //}
+     // );
+    //const data = await response.json();
+    //setTasks(data);
 
       
-      }
-      fetchTasks();
-      }, []);
+     // }
+      //fetchTasks();
+     // }, []);
 
 
   function onAddTaskSubmit (title, description) {
